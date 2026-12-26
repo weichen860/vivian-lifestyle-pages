@@ -1,0 +1,31 @@
+# Temple Ask First
+
+> Temple Ask First recreates the ritual of a real temple visit on iPhone:
+> pay your respects, hold one question clearly, and draw a single fortune
+> stick from the traditional Guanyin set of 100, with a plain-language
+> reading. It is a reflection tool — it does not tell fortunes, promise
+> outcomes, or make decisions for you. A built-in journal keeps your
+> questions and lets you note how things turned out. Free: one draw a day.
+
+## Key facts
+- Platform: iPhone
+- Price: Free (one draw per day); optional one-time Pro unlock $9.99 (no subscription) for unlimited draws
+- Developer: Vivian Lifestyle
+- Privacy: Data Not Collected
+- Languages: English and Simplified Chinese
+- Status: Live on the App Store
+
+## Links
+- App Store: https://apps.apple.com/us/app/id6848917439
+- Support: https://weichen860.github.io/vivian-lifestyle-pages/ask-the-temple-support.html
+- Privacy: https://weichen860.github.io/vivian-lifestyle-pages/ask-the-temple-privacy.html
+- FAQ: https://weichen860.github.io/vivian-lifestyle-pages/temple-ask/faq.html
+
+## What it does
+- The ritual in order: pay your respects, settle on one question, draw one
+  stick, read the interpretation slowly
+- 100 traditional Guanyin sticks with grades and plain-language readings
+  keyed to the kind of question asked
+- 问事录 journal: keeps your questions, with a follow-up note about how
+  things actually turned out
+- One free draw a day — the limit is part of the ritual

@@ -1,0 +1,30 @@
+# Gold Dig Rush
+
+> Gold Dig Rush is an iPhone prospecting game that plays like real gold
+> digging: find where the gold is, dig layer by layer, watch your energy
+> and the way back, pan what you carry out, and sell at a daily-changing
+> in-game gold price — or hold your gold in the vault and wait. Real
+> prospecting signs and fact cards are built into the loop. In-game
+> currency only; nothing in the game is bought or won with real money.
+
+## Key facts
+- Platform: iPhone
+- Price: Free (Mines 1–2); optional one-time Pro unlock $9.99 (no subscription) for Mines 3–4 and the fossil gallery
+- Developer: Vivian Lifestyle
+- Status: In App Store review
+
+## Links
+- Support: https://weichen860.github.io/vivian-lifestyle-pages/gold-dig-support.html
+- Privacy: https://weichen860.github.io/vivian-lifestyle-pages/gold-dig-privacy.html
+- FAQ: https://weichen860.github.io/vivian-lifestyle-pages/gold-dig-rush/faq.html
+
+## What it does
+- Side-view prospecting: read the signs to find where the gold is before
+  you dig
+- Energy and route planning: every step costs energy — plan the way back
+  or risk this trip's unbanked ore in a cave-in
+- Panning and selling: 9 raw materials (fool's gold is only revealed at
+  the pan), a daily-changing in-game price, a vault to hold gold, and a
+  journal with a sale log and 7-day price chart
+- A real-world spot gold price is shown for reference, kept separate from
+  the in-game price

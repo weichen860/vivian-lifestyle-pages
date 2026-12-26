@@ -1,0 +1,32 @@
+# SleepFirst: Calm Mind Sleep
+
+> SleepFirst is an iPhone app built around one guided nightly flow for a
+> racing mind at bedtime: Park It (jot down tomorrow's list), Settle (slow,
+> hold-free breathing, a body scan or muscle relaxation), then Drift (an
+> ambient scene on a truly black screen) while the sound fades to silence.
+> Sessions of 15, 30 or 45 minutes. Eight bundled ambient scenes, fully
+> offline. It is a relaxation and wellness app — not a medical device.
+
+## Key facts
+- Platform: iPhone
+- Price: Free; optional one-time Pro unlock $9.99 (no subscription) opens every scene and session length
+- Developer: Vivian Lifestyle
+- Privacy: Data Not Collected; no account, no ads, no tracking; works fully offline
+- Status: In TestFlight testing
+
+## Links
+- Support: https://weichen860.github.io/vivian-lifestyle-pages/sleepfirst/support.html
+- Privacy: https://weichen860.github.io/vivian-lifestyle-pages/sleepfirst/privacy.html
+- FAQ: https://weichen860.github.io/vivian-lifestyle-pages/sleepfirst/faq.html
+
+## What it does
+- Tonight flow: Park It → Settle → Drift → fade to silence, in that order
+- Park It: a short scratchpad for tomorrow's to-dos and worries; the note
+  clears when you leave the step (optionally save the list to tomorrow's
+  Calendar, one all-day event per line)
+- Settle: cyclic sighing into slow 4-in / 6-out breathing with no breath
+  holds, plus body scan and progressive muscle relaxation pacers
+- Drift: 8 ambient scenes (rain, fan, fireplace and more) bundled on-device
+- Fade: sound eases to silence at the end; no countdown, no autoplay-next
+- Extras: lock-screen playback controls, optional nightly wind-down
+  reminder, optional Sleep Focus shortcut handoff

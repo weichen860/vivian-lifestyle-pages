@@ -1,0 +1,28 @@
+# Daily Mind First
+
+> Daily Mind First is an iPhone app with 30 short psychology games —
+> scored quizzes, scenario choices and visual illusions — across six
+> categories: Self-Discovery, Thinking & EQ, Career, Social, Charm & Style,
+> and Love & Feelings. One game is featured each day, and every result card
+> can be shared. For entertainment only: the app provides no psychological
+> diagnosis or medical advice. The first 3 games are free.
+
+## Key facts
+- Platform: iPhone
+- Price: Free (first 3 games); optional one-time Pro unlock $9.99 (no subscription) for all 30 games
+- Developer: Vivian Lifestyle
+- Privacy: offline, no account, no ads, no analytics
+- Language: English
+- Status: In TestFlight testing
+
+## Links
+- Support: https://weichen860.github.io/vivian-lifestyle-pages/daily-mind-first/support.html
+- Privacy: https://weichen860.github.io/vivian-lifestyle-pages/daily-mind-first/privacy.html
+- FAQ: https://weichen860.github.io/vivian-lifestyle-pages/daily-mind-first/faq.html
+
+## What it does
+- 30 original games in three formats: scored quizzes (6 questions each),
+  scenario choices, and visual illusions with a reveal
+- A daily featured game, rotating through the free set
+- Result cards you can save and share
+- Six categories, each game a few minutes long

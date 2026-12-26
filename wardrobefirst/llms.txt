@@ -1,0 +1,25 @@
+# WardrobeFirst
+
+> WardrobeFirst is an iPhone app that suggests today's outfit from your
+> own clothes: photograph your wardrobe once, then each day it proposes
+> an outfit in your style — or a trend to try — built on one accent piece
+> with the rest neutrals. Swap any piece, tap "wear this", and it tracks
+> what you wore and what is due for laundry, and surfaces the clothes you
+> never wear.
+
+## Key facts
+- Platform: iPhone
+- Developer: Vivian Lifestyle
+- Status: Public beta on TestFlight
+
+## Links
+- TestFlight public beta: https://testflight.apple.com/join/MFC6kAAy
+- FAQ: https://weichen860.github.io/vivian-lifestyle-pages/wardrobefirst/faq.html
+
+## What it does
+- Daily outfit suggestions from your own clothes ("my style" or "try a
+  trend"), one accent piece and the rest neutrals
+- Swap a piece you don't feel like wearing and keep the rest of the outfit
+- Worn Today / To Laundry tracking, visible at a glance
+- Least-worn review: see the clothes that never leave the closet
+- Camera capture and quick-add for new pieces
