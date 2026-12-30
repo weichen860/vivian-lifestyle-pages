@@ -13,7 +13,7 @@
 - Developer: Vivian Lifestyle
 - Privacy: offline, no account, no ads, no analytics
 - Language: English
-- Status: In TestFlight testing
+- Status: Submitted to the App Store — waiting for review
 
 ## Links
 - Support: https://weichen860.github.io/vivian-lifestyle-pages/daily-mind-first/support.html
