@@ -9,12 +9,15 @@
 
 ## Key facts
 - Platform: iPhone
-- Price: Free; optional one-time Pro unlock $9.99 (no subscription) opens every scene and session length
+- Price: Free; optional one-time Pro unlock $9.99 (no subscription).
+  Night 1 is fully free; from night 2, Park It and Settle stay free
+  forever and Pro opens all Drift scenes and the longer fades
 - Developer: Vivian Lifestyle
 - Privacy: Data Not Collected; no account, no ads, no tracking; works fully offline
-- Status: Submitted to the App Store — waiting for review
+- Status: Live on the App Store
 
 ## Links
+- App Store: https://apps.apple.com/us/app/sleepfirst-calm-mind-sleep/id6851411691
 - Support: https://weichen860.github.io/vivian-lifestyle-pages/sleepfirst/support.html
 - Privacy: https://weichen860.github.io/vivian-lifestyle-pages/sleepfirst/privacy.html
 - FAQ: https://weichen860.github.io/vivian-lifestyle-pages/sleepfirst/faq.html
